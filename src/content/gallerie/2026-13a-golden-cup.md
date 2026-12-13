@@ -5,7 +5,7 @@ date: 2026-12-12
 periodo: 12-13 Dicembre 2026
 luogo: Caorle
 federazione: FIK
-draft: true
+draft: false
 foto:
   - immagine: /media/gallerie/2026-13a-golden-cup/20000.webp
     didascalia: ''
