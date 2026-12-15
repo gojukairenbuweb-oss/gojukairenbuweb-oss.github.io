@@ -6,6 +6,7 @@ menu: true
 cover: /media/pagine/responsabili-europei/paesi-ikga.webp
 cover_alt: Le bandiere dei paesi aderenti all'I.K.G.A. attorno al logo dell'associazione
 galleria: []
+album: []
 allegati:
   - titolo: European Responsible I.K.G.A. (PDF)
     file: /media/documenti/responsabili-europei-ikga.pdf
@@ -15,7 +16,7 @@ Responsabili dell'I.K.G.A. in Europa.
 
 | Paese | Responsabile | Grado | Sito web |
 | --- | --- | --- | --- |
-| Svezia | Shihan Ingo de Jong – Vicepresidente I.K.G.A. | Hanshi, 8° Dan | [gojukai.se](https://www.gojukai.se/) |
+| Svezia | Shihan Ingo de Jong – Vicepresidente I.K.G.A. | Hanshi, 9° Dan | [gojukai.se](https://www.gojukai.se/) |
 | Paesi Bassi | Shihan Jan van den Dries | Renshi, 7° Dan | [gojukai.nl](https://www.gojukai.nl/) |
 | Svizzera | Shihan Walter Seeholzer | Renshi, 6° Dan |  |
 | Regno Unito | Shihan Tony Childs | Renshi, 5° Dan |  |
