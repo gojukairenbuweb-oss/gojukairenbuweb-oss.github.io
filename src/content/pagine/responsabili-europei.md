@@ -16,6 +16,9 @@ Responsabili dell'I.K.G.A. in Europa.
 
 | Paese | Responsabile | Grado | Sito web |
 | --- | --- | --- | --- |
+| Austria | Sensei Christoph Neubauer | Jokyo, 4° Dan | [https://www.akaritatsu.at/index.php/team/](https://www.akaritatsu.at/index.php/team/) |
+| Belgio | Sensei Joachim van Opstal | Renshi, 6° Dan | [https://www.gojukai.be/](https://www.gojukai.be/) |
+| Bulgaria | Petrozar Sholev | Jokyo, 4° Dan |  |
 | Svezia | Shihan Ingo de Jong – Vicepresidente I.K.G.A. | Hanshi, 9° Dan | [gojukai.se](https://www.gojukai.se/) |
 | Paesi Bassi | Shihan Jan van den Dries | Renshi, 7° Dan | [gojukai.nl](https://www.gojukai.nl/) |
 | Svizzera | Shihan Walter Seeholzer | Renshi, 6° Dan |  |
@@ -30,11 +33,11 @@ Responsabili dell'I.K.G.A. in Europa.
 | Norvegia | Sensei Arild Aase e Sensei Bjarte Husebø | Shidoin, 3° Dan | [gojukai.no](https://www.gojukai.no/) |
 | Romania | Sensei Tiberiu Ursu | Shidoin, 3° Dan |  |
 | Danimarca | Sensei Mattias Twinge | Jokyo, 4° Dan |  |
-| Belgio | Sensei Joachim van Opstal | Jokyo, 4° Dan |  |
+
 | Slovacchia | Julius Valenta |  | [karate-kosice.sk](https://www.karate-kosice.sk/) |
 | Repubblica Ceca | Sensei Vlasislav Mika | Jokyo, 4° Dan |  |
 | Ucraina | Yuriy Vitruk |  |  |
-| Bulgaria | Petrozar Sholev |  |  |
+
 | Islanda | Stefan Alfredson |  |  |
 
 ## Altri Shihan e Sensei
