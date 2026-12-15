@@ -17,6 +17,6 @@ allegati: []
 | [Santoni Pierluigi](/pierluigi-santoni/) | 4° Dan |
 | Moccia Maurizio | 3° Dan |
 | Lotti Lucia | 3° Dan |
-| Ticconi Massimo | 3 Dan |
-|  |
-|  |
+| Ticconi Massimo | 3° Dan |
+| Nicholas Hadzovic | 1° Dan |
+| Michela Leira Tengson Romero | 1° Dan|
