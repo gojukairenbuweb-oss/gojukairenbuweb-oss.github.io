@@ -7,9 +7,7 @@ cover: /media/pagine/responsabili-europei/paesi-ikga.webp
 cover_alt: Le bandiere dei paesi aderenti all'I.K.G.A. attorno al logo dell'associazione
 galleria: []
 album: []
-allegati:
-  - titolo: European Responsible I.K.G.A. (PDF)
-    file: /media/documenti/responsabili-europei-ikga.pdf
+allegati: []
 ---
 
 Responsabili dell'I.K.G.A. in Europa.
