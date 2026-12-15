@@ -27,7 +27,7 @@ Responsabili dell'I.K.G.A. in Europa.
 | Italia | Shihan Ignazio Costarelli |  Renshi, 6° Dan |  |
 | Italia | Shihan Mario Laurini |  Renshi, 6° Dan | |
 | Italia | Shihan Luciano Masci |  Renshi, 6° Dan | [questo sito](/) |
-| Paesi Bassi | Shihan Mario Gommel, Renshi 6° Dan | [https://www.gojukaiemmen.nl/](https://www.gojukaiemmen.nl/) |
+| Paesi Bassi | Shihan Mario Gommel | Renshi 6° Dan | [https://www.gojukaiemmen.nl/](https://www.gojukaiemmen.nl/) |
 | Norvegia | Shihan Arild Aase e Shihan Bjarte Husebø | Renshi, 5° Dan | [gojukai.no](https://www.gojukai.no/) |
 | Portogallo | Sensei Alberto von Doellinger Ramos | Shidoin, 3° Dan | [https://akgp108.wixsite.com/akgp](https://akgp108.wixsite.com/akgp) |
 | Romania | Shihan Tiberiu Ursu | Renshi, 5° Dan |  |
