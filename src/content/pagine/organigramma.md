@@ -7,9 +7,7 @@ cover: /media/pagine/ikga/banner.webp
 cover_alt: Banner I.K.G.A.
 galleria: []
 album: []
-allegati:
-  - titolo: Organigramma I.K.G.A. (PDF)
-    file: /media/documenti/organigramma-ikga.pdf
+allegati: []
 ---
 
 ## Organigramma I.K.G.A.
@@ -22,9 +20,9 @@ allegati:
 
 | Vicepresidente | Grado | Area |
 | --- | --- | --- |
-| Paul Starling, Shihan | 8° Dan – Kyoshi-Shihan | Oceania |
 | Ingo de Jong, Shihan | 9° Dan – Hanshi-Shihan | Europa |
 | Peter Brandon, Shihan | 9° Dan – Hanshi-Shihan | Africa |
+| Paul Starling, Shihan | 8° Dan  – Hanshi-Shihan | Oceania|
 
 ### Segretario
 
