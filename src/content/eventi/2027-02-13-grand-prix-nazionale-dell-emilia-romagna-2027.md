@@ -1,7 +1,7 @@
 ---
 title: Grand Prix Nazionale dell'Emilia Romagna 2027
 date: 2027-02-13
-data_fine: ''
+data_fine: 2027-02-14
 luogo: Cervia (RA)
 tipo: Gara
 draft: false

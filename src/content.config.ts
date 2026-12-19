@@ -1,6 +1,9 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+// Il CMS salva '' quando un campo data facoltativo resta vuoto: lo trattiamo come assente.
+const dataOpzionale = z.preprocess((v) => (v === '' || v === null ? undefined : v), z.coerce.date().optional());
+
 // I nomi dei campi devono restare allineati a public/admin/config.yml (Sveltia).
 
 const news = defineCollection({
@@ -19,7 +22,7 @@ const eventi = defineCollection({
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(), // data di inizio
-    data_fine: z.coerce.date().optional(), // per eventi su più giorni
+    data_fine: dataOpzionale, // per eventi su più giorni
     luogo: z.string().optional(),
     tipo: z.enum(['Gara', 'Seminario', 'Esame', 'Corso', 'Altro']).default('Altro'),
     draft: z.boolean().default(false),
@@ -41,7 +44,7 @@ const gallerie = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/gallerie' }),
   schema: z.object({
     title: z.string(),
-    date: z.coerce.date().optional(),
+    date: dataOpzionale,
     periodo: z.string().optional(),
     luogo: z.string().optional(),
     categoria: z.enum(nomiCategorie),
