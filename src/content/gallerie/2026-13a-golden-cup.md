@@ -1,5 +1,5 @@
 ---
-title: 13a Golden Cup
+title: 13ª Golden Cup - Caorle 2026
 categoria: Gare nazionali
 date: 2026-12-12
 periodo: 12-13 Dicembre 2026
