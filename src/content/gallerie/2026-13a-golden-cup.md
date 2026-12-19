@@ -21,4 +21,8 @@ foto:
     didascalia: ''
   - immagine: /media/gallerie/2026-13a-golden-cup/20018.webp
     didascalia: ''
+  - immagine: /media/gallerie/2026-13a-golden-cup/20006.webp
+    didascalia: ''
+  - immagine: /media/gallerie/2026-13a-golden-cup/20087.webp
+    didascalia: ''
 ---
