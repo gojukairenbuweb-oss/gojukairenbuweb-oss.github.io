@@ -5,7 +5,7 @@ date: 2025-10-23
 periodo: ''
 luogo: Polonia
 federazione: Altro
-draft: true
+draft: false
 foto:
   - immagine: /media/gallerie/2025-european-iku-championship-polonia-2025/21193.webp
     didascalia: ''
