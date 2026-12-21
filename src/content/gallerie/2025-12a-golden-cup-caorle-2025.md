@@ -5,7 +5,7 @@ date: 2025-12-12
 periodo: ''
 luogo: Caorle (VE)
 federazione: FIK
-draft: true
+draft: false
 foto:
   - immagine: /media/gallerie/2025-12a-golden-cup-caorle-2025/21192.webp
     didascalia: ''
